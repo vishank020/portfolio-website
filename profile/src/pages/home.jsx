@@ -28,14 +28,14 @@ const Home = () => {
           </h1>
 
           <div className="text-xl md:text-2xl text-primary font-medium mb-6 h-12 flex items-center gap-2">
-            <span className="text-muted-foreground">I'm a</span>
+            <span className="text-muted-foreground">I'm</span>
             <div className="mono-font font-semibold">
               <Typewriter
                 options={{
                   strings: [
-                    'Full-Stack Developer',
-                    'AI & Agentic Systems Builder',
-                    'MLOps Engineer in progress'
+                    'a Full-Stack Developer',
+                    'an AI & Agentic Systems Builder',
+                    'an MLOps Engineer in progress'
                   ],
                   autoStart: true,
                   loop: true,
@@ -47,7 +47,7 @@ const Home = () => {
           </div>
 
           <p className="max-w-2xl mb-10 text-lg md:text-xl text-muted-foreground leading-relaxed">
-            I build agentic AI systems and robust RAG pipelines. I focus on the intersection of applied machine learning and real software engineering, building systems that run outside of notebook environments.
+            I build agentic AI systems, RAG pipelines, and the full-stack software around them, so they run outside of notebook environments.
           </p>
 
           <div className="flex flex-wrap gap-4">

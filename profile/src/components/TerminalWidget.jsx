@@ -1,22 +1,26 @@
 import React, { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 
+const skillSummary = [
+  "[LANGUAGES & FRAMEWORKS]",
+  "  > JavaScript, TypeScript, Python, Java",
+  "  > React 19, Next.js 16, Angular, Tailwind, Spring Boot 3",
+  "",
+  "[AI & AGENTS]",
+  "  > LangGraph, LangChain, LLaMA, Groq, NVIDIA NIM, Ollama",
+  "  > RAG pipelines, ChromaDB, PaddleOCR",
+  "",
+  "[DATA & DEVOPS]",
+  "  > PostgreSQL, Supabase, MongoDB, Redis, MinIO",
+  "  > Docker, GitHub Actions, Vercel, Render"
+];
+
 const systemLogs = [
   "guest@vishank-dev:~$ whoami --skills",
   "Loading neural modules... SUCCESS",
   "Fetching technical stack...",
   "",
-  "[LANGUAGES & FRAMEWORKS]",
-  "  > JavaScript, TypeScript, Python, Java",
-  "  > React.js, Angular 18, Node.js, Spring Boot 3",
-  "",
-  "[AI & MLOPS]",
-  "  > LangChain, LangGraph, LLaMA, Groq API",
-  "  > RAG pipelines, ChromaDB, FastAPI",
-  "",
-  "[DATABASES & DEVOPS]",
-  "  > PostgreSQL, MongoDB, MinIO",
-  "  > Docker, GitHub Actions, Vercel, Render",
+  ...skillSummary,
   "",
   "System ready. Type 'help' for navigation commands."
 ];
@@ -34,7 +38,7 @@ const TerminalWidget = () => {
     
     const printLine = () => {
       if (currentLine < systemLogs.length) {
-        setHistory((prev) => [...prev, { id: `boot-${currentLine}`, text: systemLogs[currentLine], isCmd: false }]);
+        setHistory((prev) => [...prev, { id: `boot-${currentLine}`, text: systemLogs[currentLine], isCmd: currentLine === 0 }]);
         currentLine++;
         timer = setTimeout(printLine, 120);
       }
@@ -74,6 +78,8 @@ const TerminalWidget = () => {
             "  experience - Scroll to Experience section\n" +
             "  education  - Scroll to Education section\n" +
             "  projects   - Scroll to Projects section\n" +
+            "  skills     - Scroll to skills (About) section\n" +
+            "  whoami     - Print my technical stack\n" +
             "  resume     - Navigate to Resume page\n" +
             "  contact    - Navigate to Contact page\n" +
             "  clear      - Clear terminal logs";
@@ -120,6 +126,10 @@ const TerminalWidget = () => {
             document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
           }, 150);
           break;
+        case "whoami":
+        case "whoami --skills":
+          response = skillSummary.join("\n");
+          break;
         case "":
           response = "";
           break;
@@ -145,7 +155,7 @@ const TerminalWidget = () => {
           <div className="w-3 h-3 rounded-full bg-yellow-500" />
           <div className="w-3 h-3 rounded-full bg-green-500" />
         </div>
-        <span className="text-muted-foreground font-semibold text-2xs md:text-xs">visitor@vishank-sandbox: ~</span>
+        <span className="text-muted-foreground font-semibold text-2xs md:text-xs">guest@vishank-dev: ~</span>
         <div className="w-10" />
       </div>
 

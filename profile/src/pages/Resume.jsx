@@ -5,8 +5,9 @@ import { GraduationCap, Award, ExternalLink, FileText } from "lucide-react";
 const Resume = () => {
   const resumeLink = "https://drive.google.com/file/d/1w0VfXwR7QKncp_XO4f50YIj-DC0BcInO/view?usp=sharing";
   const resumeEmbedLink = "https://drive.google.com/file/d/1w0VfXwR7QKncp_XO4f50YIj-DC0BcInO/preview";
-  const powerBiLink = `${process.env.PUBLIC_URL}/powerBI.pdf`;
-  const tutorialLink = `${process.env.PUBLIC_URL}/SpokenTutorial.pdf`;
+  const powerBiLink = "https://drive.google.com/file/d/1g68eu3LbceozdYUwS7k7oXzPAqXaxTR2/view?usp=sharing";
+  const tutorialLink = "https://drive.google.com/file/d/1rn01BzYqt76EK_nIT5N1UVk_hfJwi98-/view?usp=sharing";
+  const fullStackLink = "https://drive.google.com/file/d/1utfTVruCRA3PcJJKwuiCABlQCbckTiYG/view?usp=sharing";
 
   const container = {
     hidden: { opacity: 0 },
@@ -112,13 +113,18 @@ const Resume = () => {
                 <span className="text-xs text-muted-foreground group-hover/link:text-primary transition-colors">IIT Bombay</span>
               </a>
               
-              <div className="flex items-center justify-between p-3 rounded-xl border border-border/50 bg-background/50 cursor-default opacity-80">
+              <a 
+                href={fullStackLink}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-between p-3 rounded-xl border border-border/50 bg-background/50 hover:bg-primary/5 hover:border-primary/30 transition-all group/link"
+              >
                 <div className="flex items-center gap-3">
-                  <Award size={16} className="text-muted-foreground" />
+                  <FileText size={16} className="text-red-500" />
                   <span className="text-sm font-medium">FullStack Dev</span>
                 </div>
-                <span className="text-xs text-muted-foreground">Udemy</span>
-              </div>
+                <span className="text-xs text-muted-foreground group-hover/link:text-primary transition-colors">Udemy</span>
+              </a>
             </div>
           </div>
           

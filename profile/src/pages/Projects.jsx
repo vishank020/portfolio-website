@@ -1,23 +1,23 @@
 import React, { useState } from 'react';
 import { m, AnimatePresence } from 'framer-motion';
 import ProjectCard from '../components/ProjectCard';
-import { FaServer, FaCode, FaChartLine, FaLayerGroup } from 'react-icons/fa';
+import { FaCode, FaChartLine, FaLayerGroup, FaRobot, FaGraduationCap, FaPalette } from 'react-icons/fa';
 
 const projectList = [
   {
-    title: "Saarthi (Under Development)",
-    desc: "Agentic student onboarding system built for Indian engineering colleges. Implements a multi-role architecture with a React frontend and FastAPI backend. Uses PaddleOCR and rule-based extraction for document processing.",
-    tags: ["FastAPI", "React", "PaddleOCR", "Socket.IO", "Agentic Systems"],
-    icon: <FaServer />,
-    github: "#",
-    link: "#",
+    title: "Saarthi",
+    desc: "Enterprise-grade student onboarding and admission platform built around an 8-node LangGraph orchestrator. A two-tier OCR pipeline (GLM-OCR + PaddleOCR) parses 35+ Indian academic and identity documents, while ChromaDB RAG, real-time mentor chat, and strict 5-tier RBAC automate the full admission workflow.",
+    tags: ["FastAPI", "Next.js 16", "LangGraph", "ChromaDB", "Socket.IO"],
+    icon: <FaRobot />,
+    github: "",
+    link: "",
     category: "Full-Stack & Agents",
     gridClass: "md:col-span-2"
   },
   {
     title: "Vayam",
-    desc: "A comprehensive college community platform featuring authentication, anonymous models for posts, and encrypted direct messaging. Built with a robust Java backend.",
-    tags: ["Spring Boot 3", "Java 21", "Angular 18", "PostgreSQL"],
+    desc: "A full-stack community platform for students and developers — communities, posts, anonymous discussions, Q&A, real-time messaging, notifications, and moderation. Built with Spring Boot 3 and Angular 18 across 145 REST endpoints and 51 Flyway migrations, with PostgreSQL full-text search and JWT + TOTP auth.",
+    tags: ["Spring Boot 3", "Angular 18", "PostgreSQL", "WebSockets"],
     icon: <FaLayerGroup />,
     github: "https://github.com/vishank020/Vayam",
     link: "https://vayam-prj.vercel.app/feed",
@@ -25,19 +25,19 @@ const projectList = [
     gridClass: "md:col-span-1"
   },
   {
-    title: "VC Intelligence Platform",
-    desc: "AI-powered sourcing platform that turns a fund's investment thesis into an always-on discovery engine. Features faceted search, live web enrichment, and thesis-aligned company insights.",
-    tags: ["AI", "Gemini API", "React", "Node.js"],
-    icon: <FaChartLine />,
-    github: "https://github.com/vishank020/VC-Intel",
-    link: "https://vc-intel-project.vercel.app/companies",
-    category: "AI & Agents",
+    title: "LearnSphere AI",
+    desc: "Distributed academic MOOC and LMS with separate LMS and payments microservices. NVIDIA NIM (LLaMA 3.1 70B) auto-generates quizzes from lecture transcripts and powers an in-video AI tutor, alongside STOMP live classrooms, Razorpay checkout with faculty royalty splits, and verifiable PDF certificates.",
+    tags: ["Spring Boot 3", "Angular 21", "NVIDIA NIM", "WebSockets", "PostgreSQL"],
+    icon: <FaGraduationCap />,
+    github: "",
+    link: "",
+    category: "Full-Stack",
     gridClass: "md:col-span-2"
   },
   {
     title: "FinCoach AI",
-    desc: "Conversational financial assistant for budgeting and planning. Features a dual-interface CRUD application powered by LLaMA 3.2 via Ollama.",
-    tags: ["LLaMA 3.2", "Ollama", "Python", "React"],
+    desc: "Chat-first AI financial coach for India. A 7-tool LLM agent reads real transactions, tracks goals, and analyzes spending, streaming responses over SSE while every write action is gated behind an explicit confirmation card. Groq → NVIDIA NIM fallback, Supabase RLS, and 10 Indian languages.",
+    tags: ["FastAPI", "Next.js 14", "Supabase", "Groq", "LLM Agents"],
     icon: <FaChartLine />,
     github: "https://github.com/vishank020/fincoach",
     link: "https://fincoachai.vercel.app/",
@@ -45,10 +45,10 @@ const projectList = [
     gridClass: "md:col-span-1"
   },
   {
-    title: "CozyPixels Design System",
-    desc: "A modern, semantic UI toolkit and theme engine. Features bespoke Tailwind utility classes, robust HSL color variables, and fluid transitions.",
-    tags: ["React", "Tailwind CSS", "UI/UX"],
-    icon: <FaCode />,
+    title: "CozyPixels Web",
+    desc: "Open-source gallery for 939 cozy wallpapers across Catppuccin, Nord, and One Dark. A build-time pipeline catalogs the collection from GitHub into a 260 KB manifest, shipping as a fully static Next.js site with instant search, a keyboard-accessible lightbox, and zero backend or hosting cost.",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Tailwind v4"],
+    icon: <FaPalette />,
     github: "https://github.com/vishank020/CozyPixel.web",
     link: "https://vishank020.github.io/CozyPixel.web",
     category: "Frontend",
@@ -56,9 +56,9 @@ const projectList = [
   },
   {
     title: "Portfolio Website",
-    desc: "This very website! A highly intentional, responsive personal portfolio built with the CozyPixels design engine. Features terminal integrations, theme switching, and asymmetric bento layouts.",
-    tags: ["React", "Framer Motion", "Tailwind CSS"],
-    icon: <FaLayerGroup />,
+    desc: "This very site — a data-driven React portfolio with a three-palette theme engine (Catppuccin, Nord, One Dark), an interactive terminal with command-based navigation, and a filterable bento project grid. Deployed automatically to GitHub Pages via GitHub Actions.",
+    tags: ["React 19", "Tailwind CSS", "Framer Motion", "React Router"],
+    icon: <FaCode />,
     github: "https://github.com/vishank020/portfolio-website",
     link: "https://vishank020.github.io/portfolio-website/",
     category: "Frontend",

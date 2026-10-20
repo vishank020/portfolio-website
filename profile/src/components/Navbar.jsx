@@ -40,10 +40,10 @@ const Navbar = () => {
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8 text-sm font-medium">
           <NavLink to="/" end className={navLinkClass}>Home</NavLink>
+          <button type="button" onClick={() => scrollToSection('about')} className={baseNavClass}>About Me</button>
           <button type="button" onClick={() => scrollToSection('projects')} className={baseNavClass}>Projects</button>
           <button type="button" onClick={() => scrollToSection('experience')} className={baseNavClass}>Experience</button>
           <button type="button" onClick={() => scrollToSection('education')} className={baseNavClass}>Education</button>
-          <button type="button" onClick={() => scrollToSection('about')} className={baseNavClass}>About Me</button>
           <NavLink to="/resume" className={navLinkClass}>Resume</NavLink>
           
           <div className="flex items-center gap-2 border-l border-border pl-6 ml-2">
@@ -88,10 +88,10 @@ const Navbar = () => {
         </div>
         <nav className="flex flex-col gap-6 p-6 text-sm font-medium">
           <NavLink to="/" end onClick={closeMenu} className={navLinkClass}>Home</NavLink>
+          <button type="button" onClick={() => scrollToSection('about')} className={baseNavClass}>About Me</button>
           <button type="button" onClick={() => scrollToSection('projects')} className={baseNavClass}>Projects</button>
           <button type="button" onClick={() => scrollToSection('experience')} className={baseNavClass}>Experience</button>
           <button type="button" onClick={() => scrollToSection('education')} className={baseNavClass}>Education</button>
-          <button type="button" onClick={() => scrollToSection('about')} className={baseNavClass}>About Me</button>
           <NavLink to="/resume" onClick={closeMenu} className={navLinkClass}>Resume</NavLink>
           
           <div className="mt-4 pt-4 border-t border-border flex flex-col gap-3">

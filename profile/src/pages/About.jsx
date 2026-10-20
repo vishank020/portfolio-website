@@ -1,5 +1,7 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { m } from 'framer-motion';
+import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import TerminalWidget from '../components/TerminalWidget';
 
 const About = () => {
@@ -20,14 +22,39 @@ const About = () => {
           
           <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
             <p>
-              I’m a B.Tech AI/ML student (TCET, Mumbai, Class of 2027) building agentic systems with tools like LangGraph and LangChain. I focus on designing RAG pipelines that hold up outside of demo environments, often working with local models or fast APIs like Groq where inference speed matters.
+              I’m a final-year B.Tech AI & ML student at TCET, Mumbai (2027), and I build the parts of AI products that usually get skipped: everything around the model. <span className="text-foreground font-medium">Saarthi</span> runs an 8-node LangGraph orchestrator over a two-tier OCR pipeline that parses 35+ document types. <span className="text-foreground font-medium">FinCoach AI</span> is a tool-using agent that has to ask for confirmation before it writes anything.
             </p>
             <p>
-              Beyond the AI layer, I’m comfortable across the full stack—handling APIs, databases (PostgreSQL/MongoDB), and deployment pipelines to own features end-to-end.
+              I work across the stack (FastAPI and Spring Boot backends, Next.js and Angular frontends, PostgreSQL and Supabase) and I deploy what I build with Docker, GitHub Actions, Vercel and Render.
             </p>
             <p>
-              My goal is to work at the intersection of applied machine learning and real software engineering. Not just writing notebooks, but shipping reliable software.
+              I’m looking for internship and full-time roles where applied ML meets production engineering.
             </p>
+          </div>
+
+          <div className="flex flex-wrap gap-3 mt-8">
+            <Link
+              to="/resume"
+              className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/25 transition-all duration-300"
+            >
+              View Resume
+            </Link>
+            <a
+              href="https://github.com/vishank020"
+              target="_blank"
+              rel="noreferrer"
+              className="px-5 py-2.5 rounded-xl border border-border bg-card/50 text-foreground text-sm font-medium flex items-center gap-2 hover:text-primary hover:border-primary hover:-translate-y-0.5 transition-all duration-300"
+            >
+              <FaGithub aria-hidden="true" /> GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/vishank-singh"
+              target="_blank"
+              rel="noreferrer"
+              className="px-5 py-2.5 rounded-xl border border-border bg-card/50 text-foreground text-sm font-medium flex items-center gap-2 hover:text-primary hover:border-primary hover:-translate-y-0.5 transition-all duration-300"
+            >
+              <FaLinkedin aria-hidden="true" /> LinkedIn
+            </a>
           </div>
         </div>
 
