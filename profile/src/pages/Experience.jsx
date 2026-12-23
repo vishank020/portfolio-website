@@ -4,7 +4,7 @@ import { m } from 'framer-motion';
 const experiences = [
   {
     id: "intern-rusaka",
-    title: "Backend Developer Intern",
+    title: "AI & Software Developer Intern",
     company: "Rusaka Technologies",
     date: "Dec 2025 – Jan 2026",
     bullets: [

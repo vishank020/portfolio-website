@@ -71,7 +71,7 @@ const Resume = () => {
               <p className="text-sm font-medium text-muted-foreground">TCET, Mumbai</p>
               <p className="text-xs text-muted-foreground pt-1">2023 – 2027</p>
               <div className="inline-block mt-3 px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
-                CGPA: 7.98 (Current)
+                CGPA: 7.97 (Current)
               </div>
             </div>
           </div>

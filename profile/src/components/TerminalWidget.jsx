@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 const skillSummary = [
   "[LANGUAGES & FRAMEWORKS]",
   "  > JavaScript, TypeScript, Python, Java",
-  "  > React 19, Next.js 16, Angular, Tailwind, Spring Boot 3",
+  "  > React 19, Next.js 16, Angular, Tailwind, Spring Boot 4",
   "",
   "[AI & AGENTS]",
   "  > LangGraph, LangChain, LLaMA, Groq, NVIDIA NIM, Ollama",

@@ -8,7 +8,7 @@ const education = [
     institution: "Thakur College of Engineering and Technology",
     date: "2023 – 2027",
     bullets: [
-      "CGPA: 7.98",
+      "CGPA: 7.97",
       "Focus areas include Agentic AI, LLM Systems, Machine Learning, and Full-Stack Development."
     ]
   },

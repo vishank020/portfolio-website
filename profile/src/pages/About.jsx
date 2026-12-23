@@ -22,13 +22,13 @@ const About = () => {
           
           <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
             <p>
-              I’m a final-year B.Tech AI & ML student at TCET, Mumbai (2027), and I build the parts of AI products that usually get skipped: everything around the model. <span className="text-foreground font-medium">Saarthi</span> runs an 8-node LangGraph orchestrator over a two-tier OCR pipeline that parses 35+ document types. <span className="text-foreground font-medium">FinCoach AI</span> is a tool-using agent that has to ask for confirmation before it writes anything.
+              I’m Vishank, a final-year B.Tech AI & ML student at TCET, Mumbai, graduating in 2027. The part of AI work I enjoy most is what happens after the demo: making a model safe and dependable enough to put in front of real people.
             </p>
             <p>
-              I work across the stack (FastAPI and Spring Boot backends, Next.js and Angular frontends, PostgreSQL and Supabase) and I deploy what I build with Docker, GitHub Actions, Vercel and Render.
+              That idea runs through what I build. <span className="text-foreground font-medium">FinCoach AI</span> is a finance agent that has to ask before it changes anything. <span className="text-foreground font-medium">Saarthi</span> lets students complete their whole college admission remotely, from document verification to enrolment, with an assistant that can never make up a fee or a deadline. <span className="text-foreground font-medium">Vayam</span> keeps anonymous posts anonymous by design, not by a checkbox.
             </p>
             <p>
-              I’m looking for internship and full-time roles where applied ML meets production engineering.
+              I work across the stack: FastAPI and Spring Boot on the backend, Next.js and Angular on the front, PostgreSQL and Supabase for data, and Docker and GitHub Actions to ship it. I’m open to AI developer and full-stack roles, part-time or remote.
             </p>
           </div>
 

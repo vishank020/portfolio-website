@@ -37,9 +37,12 @@ const ProjectCard = ({ data }) => {
       <h3 className="text-xl font-bold text-card-foreground mb-2 mono-font relative z-10">
         {data.title}
       </h3>
-      <p className="text-muted-foreground text-sm mb-5 flex-grow leading-relaxed relative z-10">
-        {data.desc}
-      </p>
+      <div className="space-y-3 text-sm leading-relaxed mb-5 flex-grow relative z-10">
+        <p className="text-card-foreground/90">{data.what}</p>
+        <p className="text-muted-foreground">{data.why}</p>
+        <p className="text-muted-foreground">{data.how}</p>
+      </div>
+
       
       <div className="flex flex-wrap gap-2 mt-auto relative z-10">
         {data.tags.map((tag) => (
