@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Catppuccin Mocha: base, mauve, peach -->
   <rect width="64" height="64" rx="15" fill="#1e1e2e"/>
-  <!-- Brush-stroke V: heavy downstroke, lighter upstroke -->
-  <path fill="#cba6f7" d="M12.5 15.6C16.4 13.9 21 13.5 24.6 14.5C27.1 22.4 29.6 31.2 32 39.4C34.6 31.1 37.1 22.6 40.3 15.1C42.4 14.5 44.7 14.7 46.6 15.5C42.6 26.1 38.6 37.6 35.3 47.6C34.6 49.5 31.8 49.7 31 47.8C26.4 37.1 19.8 26.2 12.5 15.6Z"/>
-  <!-- Terminal cursor -->
-  <rect x="43" y="43.5" width="10" height="5" rx="1.6" fill="#fab387" transform="rotate(-4 48 46)"/>
+  <g fill="none" stroke="#f5e0dc" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="7" d="M11.5 21.5C14 29 17.5 36.5 21 41.8C22.2 43.6 24 43.4 24.9 41.6C27.4 36.4 29.6 29.8 31.6 22.6"/>
+    <path stroke-width="6.2" d="M50 23.2C47.2 19.8 39.6 19.4 37.9 24.6C36.7 28.6 42 30.4 45.1 32C49.3 34.2 49.2 40.4 44.1 42.6C40.4 44.1 36.2 42.8 34.4 40.2"/>
+  </g>
+  <circle cx="53.5" cy="47.5" r="3.6" fill="#fab387"/>
 </svg>
