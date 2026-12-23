@@ -32,9 +32,9 @@ const Resume = () => {
       {/* Header */}
       <m.div variants={item} className="flex flex-col md:flex-row justify-between items-center mb-12 gap-6">
         <div>
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-2">
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-2">
             My <span className="text-primary">Resume</span>
-          </h2>
+          </h1>
           <p className="text-muted-foreground text-lg">Detailed overview of my academic and technical journey.</p>
         </div>
 
@@ -153,7 +153,7 @@ const Resume = () => {
                 src={resumeEmbedLink}
                 className="w-full h-full border-none"
                 title="Resume PDF Preview"
-                allow="autoplay"
+                loading="lazy"
               />
             </div>
           </div>

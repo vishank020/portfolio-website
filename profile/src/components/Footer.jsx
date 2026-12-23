@@ -25,7 +25,7 @@ const Footer = () => {
             rel="noreferrer"
             className="flex items-center gap-2 hover:text-primary transition whitespace-nowrap"
           >
-            <FaGithub /> GitHub
+            <FaGithub aria-hidden="true" /> GitHub
           </a>
 
           <a
@@ -34,7 +34,7 @@ const Footer = () => {
             rel="noreferrer"
             className="flex items-center gap-2 hover:text-yellow-500 transition whitespace-nowrap"
           >
-            <SiLeetcode /> LeetCode
+            <SiLeetcode aria-hidden="true" /> LeetCode
           </a>
 
           <a
@@ -43,20 +43,20 @@ const Footer = () => {
             rel="noreferrer"
             className="flex items-center gap-2 hover:text-blue-500 transition whitespace-nowrap"
           >
-            <FaLinkedin /> LinkedIn
+            <FaLinkedin aria-hidden="true" /> LinkedIn
           </a>
 
           <a
             href="mailto:singhvishank20@gmail.com"
             className="flex items-center gap-2 hover:text-primary transition break-all md:break-normal"
           >
-            <FaEnvelope /> singhvishank20@gmail.com
+            <FaEnvelope aria-hidden="true" /> singhvishank20@gmail.com
           </a>
         </div>
 
         {/* Location */}
         <div className="mt-6 flex items-center gap-2 text-sm md:justify-center md:text-base text-muted-foreground">
-          <FaLocationDot />
+          <FaLocationDot aria-hidden="true" />
           <span>Mumbai, India</span>
         </div>
 

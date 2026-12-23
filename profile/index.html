@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="catppuccin" data-mode="dark" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1e1e2e" />
+    <title>Vishank Singh | portfolio</title>
+    <meta
+      name="description"
+      content="Vishank Singh, B.Tech AI & ML student building agentic AI systems, RAG pipelines and full-stack apps. Projects, experience and resume."
+    />
+    <link rel="canonical" href="https://vishank020.github.io/portfolio-website/" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600&family=Outfit:wght@500;700;800&display=swap"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vishank020.github.io/portfolio-website/" />
+    <meta property="og:title" content="Vishank Singh | AI & Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="B.Tech AI & ML student building agentic AI systems, RAG pipelines and full-stack apps."
+    />
+    <meta property="og:image" content="https://vishank020.github.io/portfolio-website/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://vishank020.github.io/portfolio-website/og-image.png" />
+
+    <!-- Apply the saved theme before first paint so there is no flash and no hidden page -->
+    <script>
+      (function () {
+        try {
+          var root = document.documentElement;
+          var theme = localStorage.getItem('cozypixels-theme');
+          var mode = localStorage.getItem('cozypixels-mode') || 'dark';
+          if (['catppuccin', 'nord', 'onedark'].indexOf(theme) === -1) theme = 'catppuccin';
+          if (mode === 'system') {
+            mode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          root.setAttribute('data-theme', theme);
+          root.setAttribute('data-mode', mode);
+          root.classList.toggle('dark', mode === 'dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

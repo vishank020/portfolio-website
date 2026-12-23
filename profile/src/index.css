@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600&family=Outfit:wght@500;700;800&display=swap');
-
 @layer base {
   :root {
     /* ---------- Shared / Fallback (Light) ---------- */
@@ -246,4 +244,4 @@ h1, h2, h3 {
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--primary));
 }
-
+

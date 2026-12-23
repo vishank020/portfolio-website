@@ -124,21 +124,41 @@ The project is also deployable on Vercel for faster global delivery and simplifi
 ```bash
 portfolio-website/
 │
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   └── App.jsx
-│
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml
+│       └── deploy.yml        # test, build, deploy to GitHub Pages
 │
-├── package.json
-├── vite.config.js
+├── profile/                  # the app
+│   ├── index.html
+│   ├── public/               # favicon, icons, og-image, manifest, sitemap
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── lib/              # themes, analytics
+│   │   ├── assets/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.mjs
+│
 └── README.md
 ```
+---
+## Run Locally
+```bash
+cd profile
+pnpm install
+pnpm dev          # dev server
+pnpm test --run   # tests
+pnpm build        # production build in profile/build
+```
+---
+## Analytics
+Google Analytics 4 loads only in production builds that have `VITE_GA_ID` set. In CI it is read from the
+repository variable `VITE_GA_ID` (Settings → Secrets and variables → Actions → Variables).
+Because the site uses HashRouter, page views are sent manually on each route change
+(see `profile/src/lib/analytics.js`).
+
 ---
 # Connect With Me
 

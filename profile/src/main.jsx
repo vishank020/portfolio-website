@@ -2,7 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
-import reportWebVitals from './reportWebVitals';
+import { initAnalytics } from './lib/analytics';
 
 // Force browser to always open at the top of the page on refresh
 if ('scrollRestoration' in window.history) {
@@ -10,14 +10,11 @@ if ('scrollRestoration' in window.history) {
 }
 window.scrollTo(0, 0);
 
+initAnalytics();
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

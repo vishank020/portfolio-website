@@ -58,10 +58,11 @@ const Home = () => {
             >
               View My Work
             </button>
-            <Link to="/contact">
-              <button type="button" className="px-8 py-3.5 border border-border rounded-xl text-foreground font-medium hover:text-primary hover:border-primary hover:-translate-y-1 hover:bg-primary/5 transition-all duration-300 shadow-sm bg-card/50 backdrop-blur-sm">
-                Get in Touch
-              </button>
+            <Link
+              to="/contact"
+              className="px-8 py-3.5 border border-border rounded-xl text-foreground font-medium hover:text-primary hover:border-primary hover:-translate-y-1 hover:bg-primary/5 transition-all duration-300 shadow-sm bg-card/50 backdrop-blur-sm"
+            >
+              Get in Touch
             </Link>
           </div>
         </div>
@@ -72,6 +73,9 @@ const Home = () => {
           <div className="w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 rounded-full overflow-hidden border-2 border-border shadow-2xl relative mx-auto lg:ml-auto">
             <img src={myProfilePic}
               alt="Vishank Singh"
+              width="320"
+              height="320"
+              fetchPriority="high"
               className="w-full h-full object-cover" />
           </div>
         </div>

@@ -13,10 +13,16 @@ export function ThemeProvider({
   defaultTheme = "catppuccin",
   defaultMode = "system",
 }) {
-  const [theme, setThemeState] = useState(defaultTheme);
-  const [mode, setModeState] = useState(defaultMode);
-  const [resolvedMode, setResolvedMode] = useState("dark");
-  const [mounted, setMounted] = useState(false);
+  // Read saved preferences synchronously. index.html has already applied them to <html>
+  // before first paint, so there is no need to hide the page while mounting.
+  const [theme, setThemeState] = useState(() => {
+    const stored = localStorage.getItem(THEME_STORAGE_KEY);
+    return stored && themes[stored] ? stored : defaultTheme;
+  });
+  const [mode, setModeState] = useState(() => localStorage.getItem(MODE_STORAGE_KEY) ?? defaultMode);
+  const [resolvedMode, setResolvedMode] = useState(() =>
+    mode === "system" ? getSystemMode() : mode
+  );
 
   const resolveMode = useCallback((currentMode) => {
     if (currentMode === "system") return getSystemMode();
@@ -35,17 +41,9 @@ export function ThemeProvider({
   }, [resolveMode]);
 
   useEffect(() => {
-    const storedTheme = localStorage.getItem(THEME_STORAGE_KEY);
-    const storedMode = localStorage.getItem(MODE_STORAGE_KEY);
-
-    const initialTheme = storedTheme && themes[storedTheme] ? storedTheme : defaultTheme;
-    const initialMode = storedMode ?? defaultMode;
-
-    setThemeState(initialTheme);
-    setModeState(initialMode);
-    applyTheme(initialTheme, initialMode);
-    setMounted(true);
-  }, [defaultTheme, defaultMode, applyTheme]);
+    applyTheme(theme, mode);
+    // Only on mount: later changes go through setTheme / setMode
+  }, []);
 
   useEffect(() => {
     if (mode !== "system") return;
@@ -80,16 +78,6 @@ export function ThemeProvider({
     setMode,
     toggleMode,
   }), [theme, mode, resolvedMode, setTheme, setMode, toggleMode]);
-
-  if (!mounted) {
-    return (
-      <ThemeContext.Provider value={value}>
-        <div style={{ visibility: "hidden" }} aria-hidden>
-          {children}
-        </div>
-      </ThemeContext.Provider>
-    );
-  }
 
   return (
     <ThemeContext.Provider value={value}>

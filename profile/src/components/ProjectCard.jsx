@@ -14,9 +14,10 @@ const ProjectCard = ({ data }) => {
               href={data.github} 
               target="_blank" 
               rel="noreferrer" 
+              aria-label={`${data.title} source code on GitHub`}
               className="hover:text-primary hover:scale-110 transition-all duration-200"
             >
-              <FaGithub />
+              <FaGithub aria-hidden="true" />
             </a>
           )}
           {data.link && data.link !== "#" && (
@@ -24,9 +25,10 @@ const ProjectCard = ({ data }) => {
               href={data.link} 
               target="_blank" 
               rel="noreferrer" 
+              aria-label={`${data.title} live demo`}
               className="hover:text-primary hover:scale-110 transition-all duration-200"
             >
-              <FaExternalLinkAlt size={18} />
+              <FaExternalLinkAlt size={18} aria-hidden="true" />
             </a>
           )}
         </div>

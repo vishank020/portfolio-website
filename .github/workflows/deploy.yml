@@ -23,11 +23,11 @@ jobs:
 
       - uses: pnpm/action-setup@v4
         with:
-          version: 9
+          version: 11
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: pnpm
           cache-dependency-path: profile/pnpm-lock.yaml
 
@@ -35,9 +35,16 @@ jobs:
         working-directory: profile
         run: pnpm install --frozen-lockfile
 
+      - name: Test
+        working-directory: profile
+        run: pnpm test --run
+
       - name: Build
         working-directory: profile
         run: pnpm run build
+        env:
+          # GA4 measurement ID: Settings > Secrets and variables > Actions > Variables
+          VITE_GA_ID: ${{ vars.VITE_GA_ID }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

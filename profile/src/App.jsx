@@ -9,6 +9,7 @@ import { AnimatePresence, LazyMotion, domAnimation } from 'framer-motion';
 
 // Context Imports
 import { ThemeProvider } from './components/ThemeProvider';
+import { trackPageView } from './lib/analytics';
 
 // Component Imports
 import Navbar from './components/Navbar';
@@ -40,6 +41,17 @@ const ScrollToTop = () => {
   return null;
 };
 
+// Report each route change to GA4 (no-op unless analytics is configured)
+const RouteTracker = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    trackPageView(pathname);
+  }, [pathname]);
+
+  return null;
+};
+
 // Animated Routes Wrapper
 const AnimatedRoutes = () => {
   const location = useLocation();
@@ -65,6 +77,7 @@ function AppContent() {
         {/* Main wrapper using semantic tailwind classes */}
         <div className="flex flex-col min-h-screen bg-background text-foreground transition-colors duration-300 relative z-0">
           <ScrollToTop />
+          <RouteTracker />
           <Navbar />
           <main className="flex-grow">
             <AnimatedRoutes />
